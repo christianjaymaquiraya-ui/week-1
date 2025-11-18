@@ -4,22 +4,6 @@
 
 ## Development Environment Checklist
 
-### ✅ Node.js installed
-**Screenshot:**
-<img width="944" height="78" alt="node-version" src="https://github.com/user-attachments/assets/49f2543a-47aa-4585-99f0-e94456df56f1" />
-
-
-### ✅ Git installed
-**Screenshot:**
-<img width="1058" height="67" alt="git-version" src="https://github.com/user-attachments/assets/193b492b-d141-4359-bea6-469ac97bc223" />
-
-### ✅ VS Code Insider running with GitHub Copilot enabled
-**Screenshot:**
-<img width="1519" height="1154" alt="vscode-copilot" src="https://github.com/user-attachments/assets/a2404fe6-634e-4eed-91c8-f400f1850882" />
-
-### ✅ Claude Desktop open with all 4 MCP servers connected
-**Screenshot:**
-<img width="932" height="912" alt="claude-mcp" src="https://github.com/user-attachments/assets/5e3f00ed-a139-46c2-9ce3-e97b20902270" />
 
 ## MCP Servers Purpose
 
